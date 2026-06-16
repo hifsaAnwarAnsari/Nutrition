@@ -1,0 +1,749 @@
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fugaz+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/brands.min.css" />
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./navstyle.css">
+</head>
+
+<body>
+    <div class="main">
+        <div class="header">
+            <nav class="navbar navbar-expand-lg">
+                <div class="container-fluid">
+                    <a class="navbar-brand navlogo" href="#">F.</a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarScroll" aria-controls="navbarScroll" aria-expanded="false"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse justify-content-between" id="navbarScroll">
+                        <div class="left">
+                            <ul class="navbar-nav me-auto ">
+                                <li class="nav-item mr-2">
+                                    <a class="nav-link nav-link-text active" aria-current="page" href="./index.html"> <i
+                                            class="fa-solid fa-house img-icon"></i> Home</a>
+                                </li>
+                                <li class="nav-item mr-2">
+                                    <a class="nav-link nav-link-text" href="#"> <i
+                                            class="fa-solid fa-calendar-days img-icon"></i> Meal
+                                        Plans</a>
+                                </li>
+                                <li class="nav-item mr-2">
+                                    <a class="nav-link nav-link-text" href="#"> <i
+                                            class="fa-solid fa-spoon img-icon"></i>Nutrition</a>
+                                </li>
+                                <li class="nav-item mr-2">
+                                    <a class="nav-link nav-link-text" href="#"> <i
+                                            class="fa-solid fa-chart-simple img-icon"></i>
+                                        Analytics</a>
+                                </li>
+                                <li class="nav-item mr-2">
+                                    <a class="nav-link nav-link-text" href="./orderGroceries.html"> <i
+                                            class="fa-solid fa-cart-shopping img-icon"></i> Order
+                                        Groceries</a>
+                                </li>
+                                <li class="nav-item mr-2">
+                                    <a class="nav-link nav-link-text" href="#"> <i
+                                            class="fa-solid fa-users img-icon"></i> Forum</a>
+                                </li>
+                                <li class="nav-item mr-2">
+                                    <a class="nav-link nav-link-text" href="./RecipeList.html"> <i
+                                            class="fa-regular fa-rectangle-list img-icon"></i>Recipes
+                                        <span class="badge-value badge">+3</span></a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="rightnav">
+                            <ul class="navbar-nav me-auto">
+                                <li class="nav-item mr-2">
+                                    <a class="nav-link nav-link-bg" href="#"> <i
+                                            class=" fa-solid fa-headphones nav-link-licon"></i> </a>
+                                </li>
+                                <li class="nav-item mr-2">
+                                    <a class="nav-link nav-link-bg" href="#"> <i
+                                            class="fa-regular fa-bell nav-link-licon"></i></a>
+                                </li>
+                                <li class="nav-item ">
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <img src="./asset/pic.jpg" class="profile-img-round data-profile-img"
+                                            alt="Profile Picture">
+                                        <div class="d-flex flex-column  justify-content-between">
+                                            <span class="profile-name pagetitle-lg">Jessica</span>
+                                            <span class="profile-email pagetitle-text">Jessica@gmail.com</span>
+                                        </div>
+                                    </div>
+
+                                </li>
+
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+            </nav>
+        </div>
+        <section id="Recipes-detail-sec" class="Recipe-detail-section">
+            <div class="container-fluid">
+                <div class="row mt-3">
+                    <div class="col-lg-3 col-md-3 col-sm-12">
+                        <div class="page-wrapper chiller-theme toggled dat-nav-anim">
+                            <nav id="sidebar" class="sidebar-wrapper">
+                                <div class="sidebar-content">
+                                    <!-- sidebar-header  -->
+                                    <div class="sidebar-search">
+                                        <div>
+                                            <div class="input-group">
+                                                <input type="text" class="form-control search-menu"
+                                                    placeholder="Search...">
+                                                <div class="input-group-append">
+                                                    <span class="input-group-text">
+                                                        <i class="fa fa-search" aria-hidden="true"></i>
+                                                    </span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- sidebar-search  -->
+                                    <div class="sidebar-menu">
+                                        <ul>
+
+                                            <li class="sidebar-dropdown">
+                                                <a href="#">
+                                                    <img class="nav-img-sm" src="./asset/recipeList/culinary.png"
+                                                        alt="">
+                                                    <span>Meal Type</span>
+
+                                                </a>
+                                                <div class="sidebar-submenu">
+                                                    <ul>
+                                                        <li>
+                                                            <a href="#">Breakfast
+                                                                <span class="badge status-badge--rag--red">+1</span>
+                                                            </a>
+                                                        </li>
+                                                        <li>
+                                                            <a href="#">Lunch</a>
+                                                        </li>
+                                                        <li>
+                                                            <a href="#">Dinner</a>
+                                                        </li>
+                                                        <li>
+                                                            <a href="#">Snacks</a>
+                                                        </li>
+                                                        <li>
+                                                            <a href="#">Deserts</a>
+                                                        </li>
+                                                        <li>
+                                                            <a href="#">Drink</a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                            </li>
+                                            <li class="sidebar-dropdown active">
+                                                <a href="#">
+                                                    <img class="nav-img-sm" src="./asset/recipeList/pyramid.png" alt="">
+                                                    <span>Dietary Preferences</span>
+
+                                                </a>
+                                                <div class="sidebar-submenu">
+                                                    <ul>
+                                                        <li>
+                                                            <a href="#">vegetarian
+                                                                <span class="badge status-badge--rag--red">+1</span>
+                                                            </a>
+                                                        </li>
+                                                        <li>
+                                                            <a href="#">Low Carb</a>
+                                                        </li>
+                                                        <li>
+                                                            <a href="#">Gluten-Free</a>
+                                                        </li>
+                                                        <li>
+                                                            <a href="#">Keto</a>
+                                                        </li>
+                                                        <li>
+                                                            <a href="#">Dairy-Free</a>
+                                                        </li>
+
+                                                    </ul>
+                                                </div>
+                                            </li>
+                                            <li class="sidebar-dropdown">
+                                                <a href="#">
+                                                    <img class="nav-img-sm" src="./asset/recipeList/heartbeat.png"
+                                                        alt="">
+                                                    <span>Health Goals</span>
+
+                                                </a>
+
+                                            </li>
+                                            <li class="sidebar-dropdown">
+                                                <a href="#">
+                                                    <img class="nav-img-sm" src="./asset/recipeList/chef.png" alt="">
+                                                    <span>Cuisine</span>
+
+                                                </a>
+
+                                            </li>
+                                            <li class="sidebar-dropdown">
+                                                <a href="#">
+                                                    <img class="nav-img-sm" src="./asset/recipeList/calendar.png"
+                                                        alt="">
+                                                    <span>Special Occasions</span>
+
+                                                </a>
+
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <!-- sidebar-menu  -->
+                                </div>
+
+                            </nav>
+                        </div>
+                    </div>
+                    <div class="col-lg-9 col-md-9 col-sm-12">
+                        <div class="row mb-3 div-data-anime">
+                            <div class="col-lg-8 col-md-8 col-sm-12">
+                                <div class="banner ">
+                                    <img src="./asset/burger.png" alt="Cute Burger" class="burger-img">
+                                    <div class="banner-text">
+                                        <h2 class="recipe-card-Wheading">Got a Recipe That Rocks?</h2>
+                                        <p class="add-description">Share It & Shine! Your recipe might just become the
+                                            next big hit!</p>
+                                        <div class="banner-buttons">
+                                            <span class="badge-btn">Gain Recognition</span>
+                                            <span class="badge-btn">Inspire Others</span>
+                                            <span class="badge-btn">Showcase Your Skills</span>
+                                        </div>
+                                    </div>
+                                    <button class="add-recipe">+ Add Recipe</button>
+                                </div>
+                            </div>
+                            <div class="col-lg-4 col-md-4 col-sm-12">
+                                <div class="card main-white-card data-card-1">
+                                    <div class="card-body">
+                                        <div class="heading-div mb-3">
+                                            <div class="d-flex justify-content-between align-items-center">
+                                                <div class="d-flex align-items-center">
+                                                    <i class="fa-solid fa-receipt mr-2"></i>
+                                                    <h3 class="heading-md">Your Receipts</h3>
+                                                </div>
+
+                                            </div>
+                                        </div>
+                                        <div class="receipts-card">
+                                            <div class="d-flex align-items-center">
+                                                <span class="count">12</span> <span class="text-sm">Created</span>
+                                            </div>
+                                            <div class="images">
+                                                <img src="./asset/pic.jpg" alt="">
+                                                <img src="./asset/pic.jpg" alt="">
+                                                <img src="./asset/pic.jpg" alt="">
+                                                <img src="./asset/pic.jpg" alt="">
+                                                <span class="ms-2">+7</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="slider-card-one mb-2">
+                            <div class="heading-div mb-2 anim-data">
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div class="d-flex align-items-center">
+                                        <img src="./asset/recipeList/recipe-book.png" alt="" class="img-xm mr-2">
+                                        <h3 class="heading-md">Recommended</h3>
+                                    </div>
+                                    <div class="text-right">
+                                        <a class="button-arrow mr-1" href="#carouselExampleIndicators2" role="button"
+                                            data-slide="prev">
+                                            <i class="fa-solid fa-chevron-left"></i>
+                                        </a>
+                                        <a class="button-arrow mb-3 " href="#carouselExampleIndicators2" role="button"
+                                            data-slide="next">
+                                            <i class="fa-solid fa-chevron-right"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="carouselExampleIndicators2" class="carousel slide" data-ride="carousel"
+                                data-interval="false">
+                                <div class="carousel-inner">
+
+                                    <!-- First carousel item with 3 cards -->
+                                    <div class="carousel-item  active">
+                                        <div class="row">
+                                            <div class="col-md-3">
+                                                <div class="card anim-data-slider-2"
+                                                    style="border:none;border-radius: 25px;">
+                                                    <div class="card-body">
+                                                        <a href="./RecipeDetailsscreen.html">
+                                                            <img class="mb-3 img-fluid"
+                                                                src="./asset/shrimpstirfrybrownrice/maxresdefault.jpg"
+                                                                style="object-fit: cover;
+                                   height:100px;
+                                    width: 100%;
+                                    border-radius: 25px;">
+
+                                                            <h4 class="heading-md">Shrimp Stir-Fry <span
+                                                                    class="ml-2 badge status-badge--rag--red">new</span>
+                                                            </h4>
+                                                            <p class="text text-sm my-2">healthy stir-fry with succulent
+                                                                shrimp, colorful vegetables, and a side of brown rice.
+                                                            </p>
+
+                                                            <div
+                                                                class="d-flex justify-content-between align-items-center">
+                                                                <span
+                                                                    class="status-badge badge ">
+                                                                    <img class="img-rating mr-1"
+                                                                        src="./asset/shrimpstirfrybrownrice/chef-hat.png"
+                                                                        alt="">
+                                                                    <img class="mr-1 img-rating"
+                                                                        src="./asset/shrimpstirfrybrownrice/chef-hat.png"
+                                                                        alt="">Medium</span>
+
+                                                                <div class="d-flex">
+                                                                    <div class="d-flex justify-content-between">
+                                                                        <span
+                                                                            class=" badge no-border status-badge--rag--white"><i
+                                                                                class="fa-solid fa-thumbs-up mr-1 mr-1"></i>22.1k</span>
+                                                                        <span
+                                                                            class=" badge no-border status-badge--rag--white "><i
+                                                                                class="fa-solid fa-eye mr-1 mr-1"></i>156.3k</span>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </a>
+                                                    </div>
+                                                </div>
+
+                                            </div>
+
+                                            <div class="col-md-3">
+                                                <div class="card anim-data-slider-2"
+                                                    style="border:none;border-radius: 25px;">
+                                                    <div class="card-body">
+                                                        <img class="mb-3 img-fluid"
+                                                            src="https://www.ruchiskitchen.com/wp-content/uploads/2020/09/Chicken-Biryani-Recipe-01-1-500x500.jpg"
+                                                            style="object-fit: cover;
+                                   height:100px;
+                                    width: 100%;
+                                    border-radius: 25px;">
+
+                                                        <h4 class="heading-md">Chicken Biryani <span
+                                                                class="ml-2 badge status-badge--rag--red">new</span>
+                                                        </h4>
+                                                        <p class="text text-sm my-2">Learn to make the best biryani at
+                                                            home with this detailed step-by-step recipe.</p>
+
+                                                        <div class="d-flex justify-content-between align-items-center">
+                                                            <span class="tag badge green-tag">
+                                                                <img class="mr-1 img-rating"
+                                                                    src="./asset/shrimpstirfrybrownrice/hatgg.png"
+                                                                    alt="">Easy</span>
+
+                                                            <div class="d-flex">
+                                                                <div class="d-flex justify-content-between">
+                                                                    <span
+                                                                        class=" badge no-border status-badge--rag--white"><i
+                                                                            class="fa-solid fa-thumbs-up mr-1 mr-1"></i>22.1k</span>
+                                                                    <span
+                                                                        class=" badge no-border status-badge--rag--white "><i
+                                                                            class="fa-solid fa-eye mr-1 mr-1"></i>156.3k</span>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="col-md-3">
+                                                <div class="card anim-data-slider-2"
+                                                    style="border:none;border-radius: 25px;">
+                                                    <div class="card-body">
+                                                        <img class="mb-3 img-fluid"
+                                                            src="https://www.masala.tv/wp-content/uploads/2021/07/SPICY-DEGI-CHICKEN-PULAOo.jpg"
+                                                            style="object-fit: cover;
+                                   height:100px;
+                                    width: 100%;
+                                    border-radius: 25px;">
+
+                                                        <h4 class="heading-md">Degi Chicken Pulao <span
+                                                                class="ml-2 badge status-badge--rag--red">new</span>
+                                                        </h4>
+                                                        <p class="text text-sm my-2">A classic Spicy Degi Chicken Pulao
+                                                            recipe that's truly hard to mess up.</p>
+
+                                                        <div class="d-flex justify-content-between align-items-center">
+                                                            <span class="status-badge badge status-badge--brand--hard">
+                                                                <img class="img-rating mr-1"
+                                                                    src="./asset/shrimpstirfrybrownrice/hathard.png"
+                                                                    alt="">
+                                                                <img class="img-rating mr-1"
+                                                                    src="./asset/shrimpstirfrybrownrice/hathard.png"
+                                                                    alt="">
+                                                                <img class="mr-1 img-rating"
+                                                                    src="./asset/shrimpstirfrybrownrice/hathard.png"
+                                                                    alt="">Hard</span>
+
+                                                            <div class="d-flex">
+                                                                <div class="d-flex justify-content-between">
+                                                                    <span
+                                                                        class=" badge no-border status-badge--rag--white"><i
+                                                                            class="fa-solid fa-thumbs-up mr-1 mr-1"></i>22.1k</span>
+                                                                    <span
+                                                                        class=" badge no-border status-badge--rag--white "><i
+                                                                            class="fa-solid fa-eye mr-1 mr-1"></i>156.3k</span>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="col-md-3">
+                                                <div class="card anim-data-slider-2"
+                                                    style="border:none;border-radius: 25px;">
+                                                    <div class="card-body">
+                                                        <img class="mb-3 img-fluid"
+                                                            src="https://media.cnn.com/api/v1/images/stellar/prod/240208221955-pakora.jpg?q=w_1110,c_fill/f_webp"
+                                                            style="object-fit: cover;
+                                   height:100px;
+                                    width: 100%;
+                                    border-radius: 25px;">
+
+                                                        <h4 class="heading-md">Pakoras <span
+                                                                class="ml-2 badge status-badge--rag--red"></span></h4>
+                                                        <p class="text text-sm my-2">These easy-to-make crispy, fried
+                                                            fritters are a classic finger food served as a starter or a
+                                                            side dish.</p>
+
+                                                        <div class="d-flex justify-content-between align-items-center">
+                                                            <span class="tag badge green-tag">
+                                                                <img class="mr-1 img-rating"
+                                                                    src="./asset/shrimpstirfrybrownrice/hatgg.png"
+                                                                    alt="">Easy</span>
+
+                                                            <div class="d-flex">
+                                                                <div class="d-flex justify-content-between">
+                                                                    <span
+                                                                        class=" badge no-border status-badge--rag--white"><i
+                                                                            class="fa-solid fa-thumbs-up mr-1mr-2"></i>22.1k</span>
+                                                                    <span
+                                                                        class=" badge no-border status-badge--rag--white "><i
+                                                                            class="fa-solid fa-eye mr-1 mr-1"></i>156.3k</span>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                        </div>
+                                    </div>
+
+                                    <!-- Third carousel item with 3 cards -->
+                                    <div class="carousel-item">
+                                        <div class="row">
+                                            <div class="col-md-3">
+                                                <div class="card anim-data-slider-2"
+                                                    style="border:none;border-radius: 25px;">
+                                                    <div class="card-body">
+                                                        <img class="mb-3 img-fluid"
+                                                            src="https://media.cnn.com/api/v1/images/stellar/prod/181019130132-02-pakistan-food-shami-kebab.jpg?q=w_1110,c_fill/f_webp"
+                                                            style="object-fit: cover;
+                                       height:100px;
+                                        width: 100%;
+                                        border-radius: 25px;">
+
+                                                        <h4 class="heading-md">Kebabs <span
+                                                                class="ml-2 badge status-badge--rag--red"></span></h4>
+                                                        <p class="text text-sm my-2">Served as a snack or appetizer,
+                                                            there are many types of kebabs in Pakistani cuisine.</p>
+
+                                                        <div class="d-flex justify-content-between align-items-center">
+                                                            <span class="tag badge green-tag">
+                                                                <img class="mr-1 img-rating"
+                                                                    src="./asset/shrimpstirfrybrownrice/hatgg.png"
+                                                                    alt="">Easy</span>
+
+                                                            <div class="d-flex">
+                                                                <div class="d-flex justify-content-between">
+                                                                    <span
+                                                                        class=" badge no-border status-badge--rag--white"><i
+                                                                            class="fa-solid fa-thumbs-up mr-1 mr-1"></i>22.1k</span>
+                                                                    <span
+                                                                        class=" badge no-border status-badge--rag--white "><i
+                                                                            class="fa-solid fa-eye mr-1 mr-1"></i>156.3k</span>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                        <div class="slider-card-two">
+                            <div class="heading-div mb-2 anim-data">
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div class="d-flex align-items-center">
+                                        <img src="./asset/recipeList/recipe-book.png" alt="" class="img-xm mr-2">
+                                        <h3 class="heading-md">Recommended</h3>
+                                    </div>
+                                    <div class="text-right">
+                                        <a class="button-arrow mr-1" href="#carouselExample-Indicators" role="button"
+                                            data-slide="prev">
+                                            <i class="fa-solid fa-chevron-left"></i>
+                                        </a>
+                                        <a class="button-arrow mb-3 " href="#carouselExample-Indicators" role="button"
+                                            data-slide="next">
+                                            <i class="fa-solid fa-chevron-right"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="carouselExample-Indicators" class="carousel slide" data-ride="carousel"
+                                data-interval="false">
+                                <div class="carousel-inner">
+
+                                    <!-- First carousel item with 3 cards -->
+                                    <div class="carousel-item  active">
+                                        <div class="row">
+                                            <div class="col-md-3">
+                                                <div class="card anim-data-slider"
+                                                    style="border:none;border-radius: 25px;">
+                                                    <div class="card-body">
+                                                        <img class="mb-3 img-fluid"
+                                                            src="https://media.cnn.com/api/v1/images/stellar/prod/240208220630-golgappa-1.jpg?q=w_1110,c_fill/f_webp"
+                                                            style="object-fit: cover;
+                                   height:100px;
+                                    width: 100%;
+                                    border-radius: 25px;">
+
+                                                        <h4 class="heading-md">Gol gappa <span
+                                                                class="ml-2 badge status-badge--rag--red">new</span>
+                                                        </h4>
+                                                        <p class="text text-sm my-2">Lorem ipsum dolor sit amet
+                                                            consectetur, adipisicing elit.</p>
+
+                                                        <div class="d-flex justify-content-between align-items-center">
+                                                            <span class="status-badge badge">
+                                                                <img class="img-rating mr-1"
+                                                                    src="./asset/shrimpstirfrybrownrice/chef-hat.png"
+                                                                    alt="">
+                                                                <img class="mr-1 img-rating"
+                                                                    src="./asset/shrimpstirfrybrownrice/chef-hat.png"
+                                                                    alt="">Medium</span>
+
+                                                            <div class="d-flex">
+                                                                <div class="d-flex justify-content-between">
+                                                                    <span
+                                                                        class=" badge no-border status-badge--rag--white"><i
+                                                                            class="fa-solid fa-thumbs-up mr-1 mr-1"></i>22.1k</span>
+                                                                    <span
+                                                                        class=" badge no-border status-badge--rag--white "><i
+                                                                            class="fa-solid fa-eye mr-1 mr-1"></i>156.3k</span>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="col-md-3">
+                                                <div class="card anim-data-slider"
+                                                    style="border:none;border-radius: 25px;">
+                                                    <div class="card-body">
+                                                        <img class="mb-3 img-fluid"
+                                                            src="https://media.cnn.com/api/v1/images/stellar/prod/240208221433-nihari.jpg?q=w_1110,c_fill/f_webp"
+                                                            style="object-fit: cover;
+                                   height:100px;
+                                    width: 100%;
+                                    border-radius: 25px;">
+
+                                                        <h4 class="heading-md">Nihari <span
+                                                                class="ml-2 badge status-badge--rag--red">new</span>
+                                                        </h4>
+                                                        <p class="text text-sm my-2">Lorem ipsum dolor sit amet
+                                                            consectetur, adipisicing elit.</p>
+
+                                                        <div class="d-flex justify-content-between align-items-center">
+                                                            <span class="tag badge green-tag">
+                                                                <img class="mr-1 img-rating"
+                                                                    src="./asset/shrimpstirfrybrownrice/hatgg.png"
+                                                                    alt="">Easy</span>
+
+                                                            <div class="d-flex">
+                                                                <div class="d-flex justify-content-between">
+                                                                    <span
+                                                                        class=" badge no-border status-badge--rag--white"><i
+                                                                            class="fa-solid fa-thumbs-up mr-1 mr-1"></i>22.1k</span>
+                                                                    <span
+                                                                        class=" badge no-border status-badge--rag--white "><i
+                                                                            class="fa-solid fa-eye mr-1 mr-1"></i>156.3k</span>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="col-md-3">
+                                                <div class="card anim-data-slider"
+                                                    style="border:none;border-radius: 25px;">
+                                                    <div class="card-body">
+                                                        <img class="mb-3 img-fluid"
+                                                            src="https://www.masala.tv/wp-content/uploads/2021/07/SPICY-DEGI-CHICKEN-PULAOo.jpg"
+                                                            style="object-fit: cover;
+                                   height:100px;
+                                    width: 100%;
+                                    border-radius: 25px;">
+
+                                                        <h4 class="heading-md">Degi Chicken Pulao <span
+                                                                class="ml-2 badge status-badge--rag--red">new</span>
+                                                        </h4>
+                                                        <p class="text text-sm my-2">Lorem ipsum dolor sit amet
+                                                            consectetur adipisicing elit.</p>
+
+                                                        <div class="d-flex justify-content-between align-items-center">
+                                                            <span class="status-badge badge status-badge--brand--hard">
+                                                                <img class="img-rating mr-1"
+                                                                    src="./asset/shrimpstirfrybrownrice/hathard.png"
+                                                                    alt="">
+                                                                <img class="img-rating mr-1"
+                                                                    src="./asset/shrimpstirfrybrownrice/hathard.png"
+                                                                    alt="">
+                                                                <img class="mr-1 img-rating"
+                                                                    src="./asset/shrimpstirfrybrownrice/hathard.png"
+                                                                    alt="">Hard</span>
+
+                                                            <div class="d-flex">
+                                                                <div class="d-flex justify-content-between">
+                                                                    <span
+                                                                        class=" badge no-border status-badge--rag--white"><i
+                                                                            class="fa-solid fa-thumbs-up mr-1 mr-1"></i>22.1k</span>
+                                                                    <span
+                                                                        class=" badge no-border status-badge--rag--white "><i
+                                                                            class="fa-solid fa-eye mr-1 mr-1"></i>156.3k</span>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="col-md-3">
+                                                <div class="card anim-data-slider"
+                                                    style="border:none;border-radius: 25px;">
+                                                    <div class="card-body">
+                                                        <img class="mb-3 img-fluid"
+                                                            src="https://media.cnn.com/api/v1/images/stellar/prod/181019131646-13-pakistan-food-paratha.jpg?q=w_1110,c_fill/f_webp"
+                                                            style="object-fit: cover;
+                                   height:100px;
+                                    width: 100%;
+                                    border-radius: 25px;">
+
+                                                        <h4 class="heading-md">Paratha<span
+                                                                class="ml-2 badge status-badge--rag--red"></span></h4>
+                                                        <p class="text text-sm my-2">Lorem ipsum dolor sit amet
+                                                            consectetur adipisicing elit.</p>
+
+                                                        <div class="d-flex justify-content-between align-items-center">
+                                                            <span class="tag badge green-tag">
+                                                                <img class="mr-1 img-rating"
+                                                                    src="./asset/shrimpstirfrybrownrice/hatgg.png"
+                                                                    alt="">Easy</span>
+
+                                                            <div class="d-flex">
+                                                                <div class="d-flex justify-content-between">
+                                                                    <span
+                                                                        class=" badge no-border status-badge--rag--white"><i
+                                                                            class="fa-solid fa-thumbs-up mr-1mr-2"></i>22.1k</span>
+                                                                    <span
+                                                                        class=" badge no-border status-badge--rag--white "><i
+                                                                            class="fa-solid fa-eye mr-1 mr-1"></i>156.3k</span>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+
+
+                                    <!-- Third carousel item with 3 cards -->
+                                    <div class="carousel-item">
+                                        <div class="row">
+                                            <div class="col-md-3">
+                                                <div class="card anim-data-slider"
+                                                    style="border:none;border-radius: 25px;">
+                                                    <div class="card-body">
+                                                        <img class="mb-3 img-fluid"
+                                                            src="https://media.cnn.com/api/v1/images/stellar/prod/181019131728-14-pakistan-food-gajrela.jpg?q=w_1110,c_fill/f_webp"
+                                                            style="object-fit: cover;
+                                   height:100px;
+                                    width: 100%;
+                                    border-radius: 25px;">
+
+                                                        <h4 class="heading-md">Gajrela<span
+                                                                class="ml-2 badge status-badge--rag--red"></span></h4>
+                                                        <p class="text text-sm my-2">Lorem ipsum dolor sit amet
+                                                            consectetur, adipisicing elit.</p>
+
+                                                        <div class="d-flex justify-content-between align-items-center">
+                                                            <span class="tag badge green-tag">
+                                                                <img class="mr-1 img-rating"
+                                                                    src="./asset/shrimpstirfrybrownrice/hatgg.png"
+                                                                    alt="">Easy</span>
+
+                                                            <div class="d-flex">
+                                                                <div class="d-flex justify-content-between">
+                                                                    <span
+                                                                        class=" badge no-border status-badge--rag--white"><i
+                                                                            class="fa-solid fa-thumbs-up mr-1mr-2"></i>22.1k</span>
+                                                                    <span
+                                                                        class=" badge no-border status-badge--rag--white "><i
+                                                                            class="fa-solid fa-eye mr-1 mr-1"></i>156.3k</span>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lettering.js/0.7.0/jquery.lettering.min.js"></script>
+    <script src="./animation.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,386 @@
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fugaz+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/brands.min.css" />
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./navstyle.css">
+
+    <link rel="stylesheet" href="gmap/css/style.css"> <!-- Resource style -->
+</head>
+
+<body>
+    <div class="main">
+        <div class="header">
+            <nav class="navbar navbar-expand-lg">
+              <div class="container-fluid">
+                <a class="navbar-brand navlogo" href="#">F.</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll"
+                  aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
+                  <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-between" id="navbarScroll">
+                  <div class="left">
+                    <ul class="navbar-nav me-auto ">
+                      <li class="nav-item mr-2">
+                        <a class="nav-link nav-link-text active" aria-current="page" href="./index.html"> <i
+                            class="fa-solid fa-house img-icon"></i> Home</a>
+                      </li>
+                      <li class="nav-item mr-2">
+                        <a class="nav-link nav-link-text" href="#"> <i class="fa-solid fa-calendar-days img-icon"></i> Meal
+                          Plans</a>
+                      </li>
+                      <li class="nav-item mr-2">
+                        <a class="nav-link nav-link-text" href="#"> <i class="fa-solid fa-spoon img-icon"></i>Nutrition</a>
+                      </li>
+                      <li class="nav-item mr-2">
+                        <a class="nav-link nav-link-text" href="#"> <i class="fa-solid fa-chart-simple img-icon"></i>
+                          Analytics</a>
+                      </li>
+                      <li class="nav-item mr-2">
+                        <a class="nav-link nav-link-text" href="./orderGroceries.html"> <i class="fa-solid fa-cart-shopping img-icon"></i> Order
+                          Groceries</a>
+                      </li>
+                      <li class="nav-item mr-2">
+                        <a class="nav-link nav-link-text" href="#"> <i class="fa-solid fa-users img-icon"></i> Forum</a>
+                      </li>
+                      <li class="nav-item mr-2">
+                        <a class="nav-link nav-link-text" href="./RecipeList.html"> <i
+                            class="fa-regular fa-rectangle-list img-icon"></i>Recipes
+                          <span class="badge-value badge">+3</span></a>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="rightnav">
+                    <ul class="navbar-nav me-auto">
+                      <li class="nav-item mr-2">
+                        <a class="nav-link nav-link-bg" href="#"> <i class=" fa-solid fa-headphones nav-link-licon"></i> </a>
+                      </li>
+                      <li class="nav-item mr-2">
+                        <a class="nav-link nav-link-bg" href="#"> <i class="fa-regular fa-bell nav-link-licon"></i></a>
+                      </li>
+                      <li class="nav-item ">
+                        <div class="d-flex justify-content-between align-items-center">
+                          <img src="./asset/pic.jpg" class="profile-img-round data-profile-img" alt="Profile Picture">
+                          <div class="d-flex flex-column  justify-content-between">
+                            <span class="profile-name pagetitle-lg">Jessica</span>
+                            <span class="profile-email pagetitle-text">Jessica@gmail.com</span>
+                          </div>
+                        </div>
+      
+                      </li>
+      
+                    </ul>
+                  </div>
+                </div>
+      
+              </div>
+            </nav>
+          </div>
+        <section id="order-sec" class="order-section">
+            <div class="container-fluid">
+                <div class="row mt-3">
+                    <div class="col-lg-3 col-md-3 col-sm-12">
+                        <div class="page-wrapper chiller-theme toggled dat-nav-anim">
+                            <nav id="sidebar" class="sidebar-wrapper">
+                                <div class="sidebar-content">
+                                    <!-- sidebar-header  -->
+                                    <div class="sidebar-search">
+                                        <div>
+                                            <div class="input-group">
+                                                <input type="text" class="form-control search-menu"
+                                                    placeholder="Search...">
+                                                <div class="input-group-append">
+                                                    <span class="input-group-text">
+                                                        <i class="fa fa-search" aria-hidden="true"></i>
+                                                    </span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- sidebar-search  -->
+                                    <div class="sidebar-menu">
+                                        <ul>
+                                            <li class="sidebar-dropdown">
+                                                <a href="#">
+                                                    <img class="nav-img-sm" src="./asset/contact u/trolley.png" alt="">
+                                                    <span>Groceries</span>
+                                                </a>
+                                            </li>
+                                            <li class="sidebar-dropdown active">
+                                                <a href="#">
+                                                    <img class="nav-img-sm" src="./asset/contact u/truck (1).png"
+                                                        alt="">
+                                                    <span>Delivery</span>
+                                                </a>
+                                                <div class="sidebar-submenu">
+                                                    <ul>
+                                                        <li>
+                                                            <a href="#">Upcoming
+                                                            </a>
+                                                        </li>
+                                                        <li>
+                                                            <div
+                                                                class="d-flex justify-content-between align-items-center">
+                                                                <a href="#">in Progress</a>
+                                                                <span class="badge status-badge--rag--red">+1</span>
+                                                            </div>
+
+                                                        </li>
+                                                        <li>
+                                                            <a href="#">History</a>
+                                                        </li>
+                                                    </ul>
+                                                </div>
+                                            </li>
+                                            <li class="sidebar-dropdown">
+                                                <a href="#">
+                                                    <img class="nav-img-sm" src="./asset/contact u/wallet.png" alt="">
+                                                    <span>Payment</span>
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <!-- sidebar-menu  -->
+                                </div>
+
+                            </nav>
+                        </div>
+                    </div>
+                    <div class="col-lg-9 col-md-9 col-sm-12 div-data-anime">
+                        <div class="row mb-2 anim-data">
+                            <div class="col-12">
+                                <button class="tansparent-btn">
+                                    <i class="fa-solid fa-arrow-left mr-2"></i>
+                                    Delivery /
+                                </button>
+                                <span class="text-sm">Order #6786</span>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-12">
+                                <div class="recipedetail-container">
+                                    <div class="card main-white-card data-card-1">
+                                        <div class="card-body">
+                                            <div class="row">
+                                                <div class="col-6">
+                                                    <div class="d-flex justify-content-between">
+                                                        <div class="d-flex flex-column">
+                                                            <h1 class="recipe-card-heading">Order #6786</h1>
+                                                            <p class="recipe-card-text text-sm my-2">22 july,08:15am</p>
+                                                        </div>
+                                                        <i class=" fa-solid fa-arrow-up-from-bracket anim-data"></i>
+                                                    </div>
+                                                    <div class="order-list mb-2">
+                                                        <div class="scrollbarlgdiv">
+                                                            <table id="customers">
+                                                                <tr>
+                                                                    <td style="width: 15%;text-align: center;"><img
+                                                                            src=".//asset/shopnglist/avocado.png"
+                                                                            class="img-md-border" alt=""></td>
+                                                                    <td>
+                                                                        <div class="d-flex flex-column">
+                                                                            <h6 class="heading-sm mb-2"> Avocado</h6>
+                                                                            <span class="text-sm">Lorem ipsum dolor, sit
+                                                                                amet consectetur adipisicing.</span>
+                                                                        </div>
+                                                                    </td>
+                                                                    <td><span class="text-sm">$2.99 *6</span></td>
+                                                                    <td><span class="text-sm">$2.99</span></td>
+                                                                </tr>
+                                                                <tr>
+                                                                    <td style="width: 15%;text-align: center;"><img
+                                                                            src="./asset/shopnglist/bell-pepper.png"
+                                                                            class="img-md-border" alt=""></td>
+                                                                    <td>
+                                                                        <div class="d-flex flex-column">
+                                                                            <h6 class="heading-sm mb-2"> Bell pepper
+                                                                            </h6>
+                                                                            <span class="text-sm">Lorem ipsum dolor, sit
+                                                                                amet consectetur adipisicing.</span>
+                                                                        </div>
+                                                                    </td>
+                                                                    <td><span class="text-sm">$2.99 *6</span></td>
+                                                                    <td><span class="text-sm">$2.99</span></td>
+                                                                </tr>
+                                                                <tr>
+                                                                    <td style="width: 15%;text-align: center;"><img
+                                                                            src="./asset/shopnglist/carrot.png"
+                                                                            class="img-md-border" alt=""></td>
+                                                                    <td>
+                                                                        <div class="d-flex flex-column">
+                                                                            <h6 class="heading-sm mb-2"> Carrot</h6>
+                                                                            <span class="text-sm">Lorem ipsum dolor, sit
+                                                                                amet consectetur adipisicing.</span>
+                                                                        </div>
+                                                                    </td>
+                                                                    <td><span class="text-sm">$2.99 *6</span></td>
+                                                                    <td><span class="text-sm">$2.99</span></td>
+                                                                </tr>
+                                                                <tr>
+                                                                    <td style="width: 15%;text-align: center;"><img
+                                                                            src="./asset/shopnglist/chocolate.png"
+                                                                            class="img-md-border" alt=""></td>
+                                                                    <td>
+                                                                        <div class="d-flex flex-column">
+                                                                            <h6 class="heading-sm mb-2">Chocolate </h6>
+                                                                            <span class="text-sm">Lorem ipsum dolor, sit
+                                                                                amet consectetur adipisicing.</span>
+                                                                        </div>
+                                                                    </td>
+                                                                    <td><span class="text-sm">$2.99 *6</span></td>
+                                                                    <td><span class="text-sm">$2.99</span></td>
+                                                                </tr>
+                                                                <tr>
+                                                                    <td style="width: 15%;text-align: center;"><img
+                                                                            src="./asset/shopnglist/eggplant.png"
+                                                                            class="img-md-border" alt=""></td>
+                                                                    <td>
+                                                                        <div class="d-flex flex-column">
+                                                                            <h6 class="heading-sm mb-2"> Eggplant</h6>
+                                                                            <span class="text-sm">Lorem ipsum dolor, sit
+                                                                                amet consectetur adipisicing.</span>
+                                                                        </div>
+                                                                    </td>
+                                                                    <td><span class="text-sm">$2.99 *6</span></td>
+                                                                    <td><span class="text-sm">$2.99</span></td>
+                                                                </tr>
+                                                                <tr>
+                                                                    <td style="width: 15%;text-align: center;"><img
+                                                                            src=".//asset/shopnglist/lettuce (1).png"
+                                                                            class="img-md-border" alt=""></td>
+                                                                    <td>
+                                                                        <div class="d-flex flex-column">
+                                                                            <h6 class="heading-sm mb-2">Lettuce</h6>
+                                                                            <span class="text-sm">Lorem ipsum dolor, sit
+                                                                                amet consectetur adipisicing.</span>
+                                                                        </div>
+                                                                    </td>
+                                                                    <td><span class="text-sm">$2.99 *6</span></td>
+                                                                    <td><span class="text-sm">$2.99</span></td>
+                                                                </tr>
+                                                                <tr>
+                                                                    <td style="width: 15%;text-align: center;"><img
+                                                                            src=".//asset/shopnglist/onion (1).png"
+                                                                            class="img-md-border" alt=""></td>
+                                                                    <td>
+                                                                        <div class="d-flex flex-column">
+                                                                            <h6 class="heading-sm mb-2">onion </h6>
+                                                                            <span class="text-sm">Lorem ipsum dolor, sit
+                                                                                amet consectetur adipisicing.</span>
+                                                                        </div>
+                                                                    </td>
+                                                                    <td><span class="text-sm">$2.99 *6</span></td>
+                                                                    <td><span class="text-sm">$2.99</span></td>
+                                                                </tr>
+                                                                <tr>
+                                                                    <td style="width: 15%;text-align: center;"><img
+                                                                            src="./asset/shopnglist/potato.png"
+                                                                            class="img-md-border" alt=""></td>
+                                                                    <td>
+                                                                        <div class="d-flex flex-column">
+                                                                            <h6 class="heading-sm mb-2">Potato</h6>
+                                                                            <span class="text-sm">Lorem ipsum dolor, sit
+                                                                                amet consectetur adipisicing.</span>
+                                                                        </div>
+                                                                    </td>
+                                                                    <td><span class="text-sm">$2.99 *6</span></td>
+                                                                    <td><span class="text-sm">$2.99</span></td>
+                                                                </tr>
+                                                                <tr>
+                                                                    <td style="width: 15%;text-align: center;"><img
+                                                                            src="./asset/shopnglist/salmon.png"
+                                                                            class="img-md-border" alt=""></td>
+                                                                    <td>
+                                                                        <div class="d-flex flex-column">
+                                                                            <h6 class="heading-sm mb-2">Salmon</h6>
+                                                                            <span class="text-sm">Lorem ipsum dolor, sit
+                                                                                amet consectetur adipisicing.</span>
+                                                                        </div>
+                                                                    </td>
+                                                                    <td><span class="text-sm">$2.99 *6</span></td>
+                                                                    <td><span class="text-sm">$2.99</span></td>
+                                                                </tr>
+                                                                <tr>
+                                                                    <td style="width: 15%;text-align: center;"><img
+                                                                            src="./asset/shopnglist/tomato.png"
+                                                                            class="img-md-border" alt=""></td>
+                                                                    <td>
+                                                                        <div class="d-flex flex-column">
+                                                                            <h6 class="heading-sm mb-2">Tomato</h6>
+                                                                            <span class="text-sm">Lorem ipsum dolor, sit
+                                                                                amet consectetur adipisicing.</span>
+                                                                        </div>
+                                                                    </td>
+                                                                    <td><span class="text-sm">$2.99 *6</span></td>
+                                                                    <td><span class="text-sm">$2.99</span></td>
+                                                                </tr>
+                                                            </table>
+                                                        </div>
+                                                        <hr class="dottedline">
+                                                        <div class="d-flex justify-content-between mb-2">
+                                                            <h3 class="heading-xlg">Total</h3>
+                                                            <span class="text-sm ">$2.66</span>
+                                                        </div>
+                                                        <div class="row  align-items-center">
+                                                            <div class="col-6">
+                                                                <div class="badge status-badge--rag--red " style="padding: 20px;">
+                                                                    <div class="d-flex justify-content-between align-items-center">
+                                                                        <img src="./asset/timing.png" class="img-lg" alt="">
+                                                                        <span class="heading-sm">Estimated time:</span>
+                                                                        <span class="heading-md">10min</span>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="col-6">
+                                                                <div class="badge status-badge--rag--purple">
+                                                                    <div class="d-flex justify-content-between align-items-center">
+                                                                        <img src="./asset/contact u/truck (1).png" class="img-lg" alt="">
+                                                                        <span class="heading-sm">Courier</span>
+                                                                        <span class="heading-md">On my way</span>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                         
+                                                           
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-6">
+                                                    <section id="cd-google-map">
+                                                        <div id="google-container"></div>
+                                                        <div id="cd-zoom-in"></div>
+                                                        <div id="cd-zoom-out"></div>
+                                                    </section>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        </section>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lettering.js/0.7.0/jquery.lettering.min.js"></script>
+    <script
+        src="https://maps.googleapis.com/maps/api/js?key=AIzaSyAVJiRDZsecoVecl0fiq2xHchQdWihXr3k&libraries=places"></script>
+    <script src="gmap/js/main.js"></script>
+    <script src="gmap/js/modernizr.js"></script>
+    <script src="./animation.js"></script>
+</body>
+
+</html>

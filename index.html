@@ -1,0 +1,654 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap demo</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fugaz+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/brands.min.css" />
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./mediaScreen.css">
+</head>
+
+<body class="index-page">
+  <div class="main">
+    <div class="header">
+      <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+          <a class="navbar-brand navlogo" href="#">F.</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll"
+            aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse justify-content-between" id="navbarScroll">
+            <div class="left">
+              <ul class="navbar-nav me-auto ">
+                <li class="nav-item mr-2">
+                  <a class="nav-link nav-link-text active" aria-current="page" href="./index.html"> <i
+                      class="fa-solid fa-house img-icon"></i> Home</a>
+                </li>
+                <li class="nav-item mr-2">
+                  <a class="nav-link nav-link-text" href="#"> <i class="fa-solid fa-calendar-days img-icon"></i> Meal
+                    Plans</a>
+                </li>
+                <li class="nav-item mr-2">
+                  <a class="nav-link nav-link-text" href="#"> <i class="fa-solid fa-spoon img-icon"></i>Nutrition</a>
+                </li>
+                <li class="nav-item mr-2">
+                  <a class="nav-link nav-link-text" href="#"> <i class="fa-solid fa-chart-simple img-icon"></i>
+                    Analytics</a>
+                </li>
+                <li class="nav-item mr-2">
+                  <a class="nav-link nav-link-text" href="./orderGroceries.html"> <i class="fa-solid fa-cart-shopping img-icon"></i> Order
+                    Groceries</a>
+                </li>
+                <li class="nav-item mr-2">
+                  <a class="nav-link nav-link-text" href="#"> <i class="fa-solid fa-users img-icon"></i> Forum</a>
+                </li>
+                <li class="nav-item mr-2">
+                  <a class="nav-link nav-link-text" href="./RecipeList.html"> <i
+                      class="fa-regular fa-rectangle-list img-icon"></i>Recipes
+                    <span class="badge-value badge">+3</span></a>
+                </li>
+              </ul>
+            </div>
+            <div class="rightnav">
+              <ul class="navbar-nav me-auto">
+                <li class="nav-item mr-2">
+                  <a class="nav-link nav-link-bg" href="#"> <i class=" fa-solid fa-headphones nav-link-licon"></i> </a>
+                </li>
+                <li class="nav-item mr-2">
+                  <a class="nav-link nav-link-bg" href="#"> <i class="fa-regular fa-bell nav-link-licon"></i></a>
+                </li>
+                <li class="nav-item ">
+                  <div class="d-flex justify-content-between align-items-center">
+                    <img src="./asset/pic.jpg" class="profile-img-round data-profile-img" alt="Profile Picture">
+                    <div class="d-flex flex-column  justify-content-between">
+                      <span class="profile-name pagetitle-lg">Jessica</span>
+                      <span class="profile-email pagetitle-text">Jessica@gmail.com</span>
+                    </div>
+                  </div>
+
+                </li>
+
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </nav>
+    </div>
+    <section id="profile-detail" class="detail-section">
+      <div class="container-fluid">
+        <div class="row mt-3">
+          <div class="col-lg-9 col-md-9 col-sm-12 mb-2">
+            <div class="row mb-2">
+              <div class="col-lg-4">
+                <div class="d-flex flex-column ">
+                  <h1 class="heading-lg data-heading">Hello,<strong>Jessica</strong></h1>
+                  <div class="data-text">
+                    <span class="text-overlay"></span>
+                    <span class="text-sm data-text-sm">you have <strong class="text-dark font-weight-bold">8</strong>
+                      activities today </span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-8">
+                <div class="input-box">
+                  <i class="fa-solid fa-magnifying-glass searchIcon"></i>
+                  <input type="text" class="inputsearch" placeholder="Search here..." />
+                  <button class="iconsearchbutton"><i class="fa-solid fa-filter"></i></button>
+                </div>
+              </div>
+            </div>
+            <div class="row ">
+              <div class="col-4">
+                <div class="dailytask-container">
+                  <div class="card main-white-card data-card-1">
+                    <div class="card-body">
+
+                      <div class="heading-div">
+                        <div class="d-flex justify-content-between align-items-center">
+                          <div class="d-flex align-items-center">
+                            <img src="./asset/todaySchedule/video-player.png" alt="" class="img-sm mr-2">
+                            <h3 class="heading-md">View today's Schedule</h3>
+                          </div>
+                          <img src="./asset/todaySchedule/edit.png" alt="" class="img-sm">
+                        </div>
+                      </div>
+
+                      <div class="calendardiv mt-3">
+                        <div class="calendar-container">
+                          <button class="arrow" id="prev"><i class="fa-solid fa-chevron-left"></i></button>
+                          <div class="dates" id="date-container"></div>
+                          <button class="arrow" id="next"><i class="fa-solid fa-chevron-right"></i></button>
+                        </div>
+                      </div>
+
+                      <div class="timelinediv mt-3">
+                        <div class="scrollbar-div">
+                          <div class="timeline">
+                            <!-- Timeline Item 1 -->
+                            <div class="timeline-item">
+                              <span class="circle completed"><i class="fas fa-check"></i></span>
+                              <div class="content">
+                                <p class="text-black-sm mb-1">08:00-08:10 AM</p>
+                                <p class=" text-sm">Water Intake</p>
+                              </div>
+                            </div>
+                            <!-- Timeline Item 2 -->
+                            <div class="timeline-item">
+                              <span class="circle completed"><i class="fas fa-check"></i></span>
+                              <div class="content">
+                                <p class="text-black-sm mb-1">8:00 AM - 8:30 AM</p>
+                                <p class=" text-sm">Avocado Toast with Poached Egg</p>
+                                <span class="badge status-badge--rag--red">Breakfast</span>
+                                <span class="badge gray-tag"><i class="fas fa-fire"></i> 320kcal</span>
+                                <span class="badge gray-tag"><i class="fas fa-clock"></i> 15min</span>
+                              </div>
+                            </div>
+                            <!-- Timeline Item 3 -->
+                            <div class="timeline-item">
+                              <span class="circle"></span>
+                              <div class="content">
+                                <p class="text-black-sm mb-1">12:30 PM - 1:00 PM</p>
+                                <p class=" text-sm">Quinoa & Kale Salad with Lemon Vinaigrette</p>
+                                <span class="badge status-badge--rag--yellow">Lunch</span>
+                                <span class="badge gray-tag"><i class="fas fa-fire"></i> 450kcal</span>
+                                <span class="badge gray-tag"><i class="fas fa-clock"></i> 20min</span>
+                              </div>
+                            </div>
+                            <!-- Timeline Item 4 -->
+                            <div class="timeline-item">
+                              <span class="circle"></span>
+                              <div class="content">
+                                <p class="text-black-sm mb-1">1:00-1:10 PM</p>
+                                <p class=" text-sm">Water Intake</p>
+                              </div>
+                            </div>
+                            <!-- Timeline Item 5 -->
+                            <div class="timeline-item">
+                              <span class="circle"></span>
+                              <div class="content">
+                                <p class="text-black-sm mb-1">4:00 PM - 4:45 PM</p>
+                                <p class=" text-sm">Workout (Strength Training)</p>
+                                <span class="badge  gray-tag"><i class="fas fa-dumbbell"></i> Upper body muscles</span>
+                              </div>
+                            </div>
+                            <div class="timeline-item">
+                              <span class="circle"></span>
+                              <div class="content">
+                                <p class="text-black-sm mb-1">7:00 PM - 7:30 PM</p>
+                                <p class=" text-sm">Avocafo Toast with Poached Egg</p>
+                                <span class="badge status-badge--brand--quaternary">Dinner</span>
+                                <span class="badge gray-tag"><i class="fas fa-fire"></i> 450kcal</span>
+                                <span class="badge gray-tag"><i class="fas fa-clock"></i> 20min</span>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-8">
+                <div class="row mb-2">
+                  <div class="col-6">
+                    <div class="Report-container">
+                      <div class="report-card main-white-card card">
+                        <div class="card-body">
+                          <div class="heading-div">
+                            <div class="d-flex justify-content-between align-items-center">
+                              <div class="d-flex align-items-center">
+                                <img src="./asset/report/clipboard.png" alt="" class="img-sm mr-2">
+                                <h3 class="heading-md mr-2">Report</h3>
+                                <span class="text-sm ">Goals this week</span>
+                              </div>
+                            </div>
+                          </div>
+                          <div class="Reportdiv mt-2">
+                            <div class="row mt-2">
+                              <!-- Water Card -->
+                              <div class="col-6  gap-col-mb">
+                                <div class="elevated-card card water-card">
+                                  <div class="card-body">
+                                    <div class="d-flex justify-content-center flex-column align-items-center mb-2">
+                                      <h6 class="heading-sm">Water</h6>
+                                      <div class="mt-2 widgets-icons-2 rounded-circle bg-gradient-water text-white ms-auto">
+                                        <i class="fa-solid fa-bottle-water report-card-icon"></i>
+                                      </div>
+                                    </div>
+                                    <div class="mt-2 d-flex justify-content-center align-items-center flex-wrap flex-column" >
+                                      <h2 class="text-black-sm">2500ml</h2>
+                                      <p class="text-sm">Goal 3.1L</p>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                              <!-- Weight Card -->
+                              <div class="col-6  gap-col-mb">
+                                <div class="elevated-card card weight-card ">
+                                  <div class="card-body">
+                                     <div class="d-flex justify-content-center flex-column align-items-center mb-2">
+                                      <h6 class="heading-sm ">Weight</h6>
+                                      <div class="mt-2 widgets-icons-2 rounded-circle bg-gradient-weight text-white ms-auto">
+                                        <i class="fa-solid fa-weight-scale report-card-icon"></i>
+                                      </div>
+                                    </div>
+                                   <div class="mt-2 d-flex justify-content-center align-items-center flex-wrap flex-column" >
+                                      <h2 class="text-black-sm">62kg</h2>
+                                      <p class="text-sm">Goal 56kg</p>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                              <!-- BPM Card -->
+                              <div class="col-6  gap-col-mb">
+                                <div class="elevated-card card bpm-card ">
+                                  <div class="card-body">
+                                     <div class="d-flex justify-content-center flex-column align-items-center mb-2">
+                                      <h6 class="heading-sm ">BPM</h6>
+                                      <div class="mt-2 widgets-icons-2 rounded-circle bg-gradient-BPM text-white ms-auto">
+                                        <i class="fa-solid fa-heart-pulse report-card-icon"></i>
+                                      </div>
+                                    </div>
+                                   <div class="mt-2 d-flex justify-content-center align-items-center flex-wrap flex-column" >
+                                      <h2 class="text-black-sm">95bpm</h2>
+                                      <p class="text-sm">15min ago</p>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                              <!-- Calories Card -->
+                              <div class="col-6  gap-col-mb">
+                                <div class="elevated-card card calories-card ">
+                                  <div class="card-body">
+                                     <div class="d-flex justify-content-center flex-column align-items-center mb-2">
+                                      <h6 class="heading-sm ">Calories</h6>
+                                      <div
+                                        class="mt-2 widgets-icons-2 rounded-circle bg-gradient-calories text-white ms-auto">
+                                        <i class="fa-solid fa-fire report-card-icon"></i>
+                                      </div>
+                                    </div>
+                                   <div class="mt-2 d-flex justify-content-center align-items-center flex-wrap flex-column" >
+                                      <h2 class="text-black-sm">320kcla</h2>
+                                      <p class="text-sm">Left 1950</p>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-6">
+                    <div class="ShoppingList-container">
+                      <div class="ShoppingList-card main-white-card card">
+                        <div class="card-body">
+                          <div class="heading-div">
+                            <div class="d-flex justify-content-between align-items-center">
+                              <div class="d-flex align-items-center">
+                                <img src="./asset/shopnglist/trolley.png" alt="" class="img-sm mr-2">
+                                <h3 class="heading-md">Shopping List</h3>
+                              </div>
+                              <img src="./asset/shopnglist/right-up.png" alt="" class="img-sm">
+                            </div>
+                          </div>
+                          <div class="ShoppingListdiv mt-2">
+                            <div class="scrollbar-sm-div">
+                              <div class="shopping-item-box">
+                                <ul class="shopping-list">
+                                  <li>
+                                    <div class="d-flex">
+                                      <input type="checkbox" class="check-box-field" id="avocados" checked>
+                                      <img src="./asset/shopnglist/avocado.png" class="checkList-img" alt="Avocado">
+                                      <label for="avocados" class="text-black-sm">Avocados</label>
+                                    </div>
+                                    <span class="text-xm">(2 pcs)</sapn>
+                                  </li>
+                                  <li>
+
+                                    <div class="d-flex">
+                                      <input type="checkbox" class="check-box-field" id="salmon">
+                                      <img src="./asset/shopnglist/salmon.png" class="checkList-img" alt="Salmon">
+                                      <label for="salmon" class="text-black-sm">salmon</label>
+                                    </div>
+                                    <span class="text-xm">(2 * 150g)</span>
+
+                                  </li>
+                                  <li>
+                                    <div class="d-flex">
+                                      <input type="checkbox" class="check-box-field" id="yogurt">
+                                      <img src="./asset/shopnglist/yogurt.png" class="checkList-img" alt="Yogurt">
+                                      <label for="yogurt" class="text-black-sm">Yogurt </label>
+                                    </div>
+                                    <span class="text-xm">(200g)</span>
+                                  </li>
+                                  <li>
+                                    <div class="d-flex">
+                                      <input type="checkbox" class="check-box-field" id="almonds">
+                                      <img src="./asset/shopnglist/chocolate.png" class="checkList-img"
+                                        alt="Dark Chocolate Almonds">
+                                      <label for="almonds" class="text-black-sm">Dark Chocolate Almonds</label>
+                                    </div>
+                                    <span class="text-xm">(50g)</span>
+                                  </li>
+                                  <li>
+                                    <div class="d-flex">
+                                      <input type="checkbox" class="check-box-field" id="onion">
+                                      <img src="./asset/shopnglist/onion (1).png" class="checkList-img" alt="Red Onion">
+                                      <label for="onion" class="text-black-sm">Red Onion </label>
+                                    </div>
+                                    <span class="text-xm">(2 pcs)</span>
+                                  </li>
+                                  <li>
+                                    <div class="d-flex">
+                                      <input type="checkbox" class="check-box-field" id="bell-pepper">
+                                      <img src="./asset/shopnglist/bell-pepper.png" class="checkList-img"
+                                        alt="bell-pepper">
+                                      <label for="bell-pepper" class="text-black-sm">Bell Pepper</label>
+                                    </div>
+                                    <span class="text-xm">(2 pcs)</span>
+                                  </li>
+                                  <li>
+                                    <div class="d-flex">
+                                      <input type="checkbox" class="check-box-field" id="carrot">
+                                      <img src="./asset/shopnglist/carrot.png" class="checkList-img" alt="carrot">
+                                      <label for="carrot" class="text-black-sm">Carrot </label>
+                                    </div>
+                                    <span class="text-xm">(2 pcs)</span>
+                                  </li>
+                                  <li>
+                                    <div class="d-flex">
+                                      <input type="checkbox" class="check-box-field" id="eggplant">
+                                      <img src="./asset/shopnglist/eggplant.png" class="checkList-img" alt="eggplant">
+                                      <label for="eggplant" class="text-black-sm">Red Eggplant </label>
+                                    </div>
+                                    <span class="text-xm">(2 pcs)</span>
+                                  </li>
+                                  <li>
+                                    <div class="d-flex">
+                                      <input type="checkbox" class="check-box-field" id="lettuce">
+                                      <img src="./asset/shopnglist/lettuce (1).png" class="checkList-img" alt="lettuce">
+                                      <label for="lettuce" class="text-black-sm">Lettuce</label>
+                                    </div>
+                                    <span class="text-xm">(2 pcs)</span>
+                                  </li>
+                                  <li>
+                                    <div class="d-flex">
+                                      <input type="checkbox" class="check-box-field" id="potato">
+                                      <img src="./asset/shopnglist/potato.png" class="checkList-img" alt="Red potato">
+                                      <label for="potato" class="text-black-sm">Potato</label>
+                                    </div>
+                                    <span class="text-xm">(2 pcs)</span>
+                                  </li>
+                                  <li>
+                                    <div class="d-flex">
+                                      <input type="checkbox" class="check-box-field" id="tomato">
+                                      <img src="./asset/shopnglist/tomato.png" class="checkList-img" alt="Red tomato">
+                                      <label for="tomato" class="text-black-sm">Tomato</label>
+                                    </div>
+                                    <span class="text-xm">(2 pcs)</span>
+                                  </li>
+                                </ul>
+                              </div>
+                            </div>
+                            <a href="./orderGroceries.html" class="shop-now">
+                             <i class="fa-solid fa-cart-shopping mr-2"></i>Shop Now</a>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!--  row 2 -->
+                <div class="row gap">
+                  <div class="col-4">
+                    <div class="Daily-Intake-container">
+                      <div class="Daily-Intake-card main-white-card card">
+                        <div class="card-body">
+                          <div class="heading-div mb-3 gap-bottom">
+                            <div class="d-flex justify-content-between align-items-center">
+                              <div class="d-flex align-items-center">
+                                <img src="./asset/dailyintake/cutlery (1).png" alt="" class="img-md mr-2">
+                                <h3 class="heading-md ">Daily Intake</h3>
+                              </div>
+                            </div>
+                          </div>
+                          <div class=" DailyIntakediv mb-2">
+                            <div class="d-flex justify-content-between">
+                              <div class="stat-card daily-card-1">
+                                <div class="stat-circle">
+
+                                  <img src="./asset/dailyintake/drop-silhouette.png" class="img-icon-md" alt="">
+                                </div>
+                                <div class="dailyitemcard fat-card active">
+
+                                  <span class="card-overlay" id="percent">
+
+                                    <div class="stat-content">
+                                      <h3 class="text-xm">Fatst</h3>
+                                      <span class="text-black-sm">70</span>
+
+                                    </div>
+                                  </span>
+                                </div>
+                              </div>
+                              <!--  -->
+                              <div class="stat-card daily-card-2">
+                                <div class="stat-circle ">
+
+                                  <img src="./asset/dailyintake/meat.png" class="img-icon-md" alt="">
+                                </div>
+                                <div class="dailyitemcard proteins-card active">
+
+                                  <span class="card-overlay" id="percent">
+
+                                    <div class="stat-content">
+                                      <h3 class="text-xm">Proteins</h3>
+                                      <span class="text-black-sm">90</span>
+
+                                    </div>
+                                  </span>
+                                </div>
+                              </div>
+                              <!--  -->
+                              <div class="stat-card  daily-card-3">
+                                <div class="stat-circle ">
+
+                                  <img src="./asset/dailyintake/leaves.png" class="img-icon-md" alt="">
+                                </div>
+                                <div class="dailyitemcard carbs-card active">
+
+                                  <span class="card-overlay" id="percent">
+
+                                    <div class="stat-content">
+                                      <h3 class="text-xm"> carbs</h3>
+                                      <span class="text-black-sm">300</span>
+
+                                    </div>
+                                  </span>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <!-- water -->
+                          <div class="water-tracker gap">
+                            <div class="d-flex justify-content-between align-items-center">
+                              <span class="text-black-sm">Add Water</span> <span class="text-sm"
+                                id="add-water-value">0ml</span>
+                              <span class="text-black-sm">Total Water</span> <span class="text-sm"
+                                id="total-water-value">12.5L</span>
+                            </div>
+                            <div class="glasses gap mt-2">
+                              <div class="glass" id="glass1">
+                                <div class="add-water" id="add-water1">+</div>
+                              </div>
+                              <div class="glass" id="glass2">
+                                <div class="add-water" id="add-water2">+</div>
+                              </div>
+                              <div class="glass" id="glass3">
+                                <div class="add-water" id="add-water3">+</div>
+                              </div>
+                              <div class="glass" id="glass4">
+                                <div class="add-water" id="add-water4">+</div>
+                              </div>
+                              <div class="glass" id="glass5">
+                                <div class="add-water" id="add-water5">+</div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!--  -->
+                  <div class="col-4">
+                    <div class="Activity-container">
+                      <div class="Activity-card main-white-card card">
+                        <div class="card-body">
+                          <div class="heading-div ">
+                            <div class="d-flex justify-content-between align-items-center">
+                              <div class="d-flex align-items-center">
+                                <img src="./asset/activity/gantt-chart.png" alt="" class="img-md mr-2">
+                                <h3 class="heading-md ">Activity</h3>
+                              </div>
+                              <img src="./asset/activity/right-up.png" alt="" class="img-md">
+                            </div>
+                          </div>
+                          <div class="Activitydiv mb-3 gap bar-gap-bottom ">
+                            <div class="bar-chart">
+                              <div class="bar light" style="--percent: 50%;" data-label="Sun" data-percent="50%"></div>
+                              <div class="bar light" style="--percent: 85%;" data-label="Mon" data-percent="85%"></div>
+                              <div class="bar active" style="--percent: 70%;" data-label="Tue" data-percent="70%"></div>
+                              <div class="bar" style="--percent: 40%;" data-label="Wed" data-percent="40%"></div>
+                              <div class="bar" style="--percent: 30%;" data-label="Thu" data-percent="30%"></div>
+                              <div class="bar" style="--percent: 30%;" data-label="Fri" data-percent="30%"></div>
+                              <div class="bar" style="--percent: 30%;" data-label="Sat" data-percent="30%"></div>
+                            </div>
+                          </div>
+
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!--  -->
+                  <div class="col-4">
+                    <div class="Add-container">
+                      <div class="d-flex justify-content-center align-items-center ">
+                        <div class="add-recipe-card card ">
+                          <div class="card-body padding-add-card">
+                            <div class="stars">★★★★★</div>
+                            <div class="add-recipe-title">Got a Recipe That Rocks?</div>
+                            <div class="add-description">
+                              Share It & Shine! Your recipe might just become the next big hit!
+                            </div>
+                            <button class="btn btn-add">+ Add Recipe</button>
+                          </div>
+
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-3 col-sm-12 mb-2">
+            <div class="card recipe-card main-white-card">
+              <div class="card-body">
+                <div class="recipe-card-img mb-2">
+                  <img class="recipe-img" src="./asset/shrimpstirfrybrownrice/maxresdefault.jpg" alt="Shrimp Stir-Fry">
+                </div>
+                <div class="card-content">
+                  <h1 class="recipe-card-heading">Shrimp Stir-Fry with Brown Rice</h1>
+                  <p class="recipe-card-text text-sm my-2">A quick and healthy stir-fry with succulent shrimp,
+                    colorful
+                    vegetables, and a side of brown rice.</p>
+                  <div class="tags mb-3 gap">
+                    <span class="tag badge green-tag">Main Dish</span>
+                    <span class="tag badge gray-tag"><i class="fa-solid fa-fire mr-1"
+                        style="font-size: 10px;"></i>350kcal</span>
+                    <span class="tag badge gray-tag"><i class="fa-solid fa-clock mr-1"
+                        style="font-size: 10px;"></i>45min</span>
+                  </div>
+                  <div class="ingredients">
+                    <h3 class="heading-md">Ingredients</h3>
+                    <div class="my-2  gap ingredientbox">
+                      <div class="ingredient">
+                        <img src="./asset/shrimpstirfrybrownrice/shrimp.png" class="image-ingredient" alt="Shrimp">
+                        <span class="text-sm">60g</span>
+                      </div>
+                      <div class="ingredient">
+                        <img src="./asset/shrimpstirfrybrownrice/rice-bowl.png" class="image-ingredient" alt="Rice">
+                      <span class="text-sm">100g</span>
+                      </div>
+                      <div class="ingredient">
+                        <img src="./asset/shrimpstirfrybrownrice/onion.png" class="image-ingredient" alt="Garlic">
+                      <span class="text-sm">1/2 piece</span>
+                      </div>
+                      <div class="ingredient">
+                        <img src="./asset/shrimpstirfrybrownrice/green-pea.png" class="image-ingredient"
+                          alt="Vegetables">
+                      <span class="text-sm">20g</span>
+                      </div>
+                      <div class="ingredient">
+                        <img src="./asset/shrimpstirfrybrownrice/soy-sauce.png" class="image-ingredient" alt="Oil">
+                      <span class="text-sm">10ml</span>
+                      </div>
+                    </div>
+
+                  </div>
+                  <div class="gap rating-box mb-3">
+                    <div class="d-flex justify-content-between align-items-center">
+                      <span class="status-badge">
+                        <img class="img-rating mr-1" src="./asset/shrimpstirfrybrownrice/chef-hat.png" alt="">
+                        <img class="mr-2 img-rating" src="./asset/shrimpstirfrybrownrice/chef-hat.png"
+                          alt="">Medium</span>
+
+                      <div class="d-flex">
+                        <div class="d-flex justify-content-between">
+                          <span class=" badge no-border status-badge--rag--white"><i
+                              class="fa-solid fa-thumbs-up mr-2 mr-2"></i>22.1k</span>
+                          <span class=" badge no-border status-badge--rag--white "><i
+                              class="fa-solid fa-eye mr-2 mr-2"></i>156.3k</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="gap cta-btn-box mt-2 ">
+                    <a href="./RecipeDetailsscreen.html" class="cta-btn" >  Explore Recipe <i class="ml-2 fa-solid fa-arrow-right-long"></i></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+    </section>
+  </div>
+  </div>
+  <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js"
+    integrity="sha512-aNMyYYxdIxIaot0Y1/PLuEu3eipGCmsEUBrUq+7aVyPGMFH8z0eTP0tkqAvv34fzN6z+201d3T8HPb1svWSKHQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lettering.js/0.7.0/jquery.lettering.min.js"></script>
+  <script src="./index.js"></script>
+  <script src="./animation.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap demo</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fugaz+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/brands.min.css" />
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body class="index-page">
+  <div class="main">
+    <div class="header">
+      <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+          <a class="navbar-brand navlogo" href="#">F.</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll"
+            aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse justify-content-between" id="navbarScroll">
+            <div class="left">
+              <ul class="navbar-nav me-auto ">
+                <li class="nav-item mr-2">
+                  <a class="nav-link nav-link-text active" aria-current="page" href="./index.html"> <i
+                      class="fa-solid fa-house img-icon"></i> Home</a>
+                </li>
+                <li class="nav-item mr-2">
+                  <a class="nav-link nav-link-text" href="#"> <i class="fa-solid fa-calendar-days img-icon"></i> Meal
+                    Plans</a>
+                </li>
+                <li class="nav-item mr-2">
+                  <a class="nav-link nav-link-text" href="#"> <i class="fa-solid fa-spoon img-icon"></i>Nutrition</a>
+                </li>
+                <li class="nav-item mr-2">
+                  <a class="nav-link nav-link-text" href="#"> <i class="fa-solid fa-chart-simple img-icon"></i>
+                    Analytics</a>
+                </li>
+                <li class="nav-item mr-2">
+                  <a class="nav-link nav-link-text" href="./orderGroceries.html"> <i class="fa-solid fa-cart-shopping img-icon"></i> Order
+                    Groceries</a>
+                </li>
+                <li class="nav-item mr-2">
+                  <a class="nav-link nav-link-text" href="#"> <i class="fa-solid fa-users img-icon"></i> Forum</a>
+                </li>
+                <li class="nav-item mr-2">
+                  <a class="nav-link nav-link-text" href="./RecipeList.html"> <i
+                      class="fa-regular fa-rectangle-list img-icon"></i>Recipes
+                    <span class="badge-value badge">+3</span></a>
+                </li>
+              </ul>
+            </div>
+            <div class="rightnav">
+              <ul class="navbar-nav me-auto">
+                <li class="nav-item mr-2">
+                  <a class="nav-link nav-link-bg" href="#"> <i class=" fa-solid fa-headphones nav-link-licon"></i> </a>
+                </li>
+                <li class="nav-item mr-2">
+                  <a class="nav-link nav-link-bg" href="#"> <i class="fa-regular fa-bell nav-link-licon"></i></a>
+                </li>
+                <li class="nav-item ">
+                  <div class="d-flex justify-content-between align-items-center">
+                    <img src="./asset/pic.jpg" class="profile-img-round data-profile-img" alt="Profile Picture">
+                    <div class="d-flex flex-column  justify-content-between">
+                      <span class="profile-name pagetitle-lg">Jessica</span>
+                      <span class="profile-email pagetitle-text">Jessica@gmail.com</span>
+                    </div>
+                  </div>
+
+                </li>
+
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </nav>
+    </div>
+    <section id="Recipes-detail-sec" class="Recipe-detail-section">
+      <div class="container-fluid">
+        <div class="row mt-3">
+          <div class="col-lg-9 col-md-9 col-sm-12">
+            <div class="row mb-2 anim-data">
+              <div class="col-lg-12">
+                <button class="tansparent-btn">
+                  <i class="fa-solid fa-arrow-left mr-2"></i> Back /
+                </button>
+                <span class="text-sm  ">Shrimp Stir-Fry with Brown Rice</span>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-12">
+                <div class="recipedetail-container">
+                  <div class="card main-white-card data-card-1">
+                    <div class="card-body">
+                      <div class="row mb-2">
+                        <div class="col-5">
+                          <div class="image-size lg-img-round anim-data-img">
+                            <img src="./asset/shrimpstirfrybrownrice/maxresdefault.jpg"
+                              alt="Shrimp Stir-Fry with Brown Rice" class=" lg-img-round" width="100%">
+                          </div>
+                        </div>
+                        <div class="col-7">
+                          <div class="mb-2 d-flex justify-content-between align-items-center">
+                            <h1 class="recipe-card-heading anim-data">Shrimp Stir-Fry with Brown Rice</h1>
+                            <div class="iconsList">
+                              <i class="fa-solid fa-heart anim-data" style="color: #ec6d64;" ></i>
+                              <i class="fa-solid fa-store mx-2 anim-data" style="color: #575757"></i>
+                              <i class="fa-solid fa-arrow-up-from-bracket anim-data" style="color: #575757"></i>
+                            </div>
+                          </div>
+                          <div class="meta-container">
+                            <div class="meta anim-data">
+                              <span class="tag badge gray-tag ">Main dish</span>
+                              <span class="tag badge gray-tag"><i class="fa-solid fa-fire mr-1"></i> 350kcal</span>
+                              <span class="tag badge gray-tag"><i class="fa-solid fa-clock mr-1"></i> 45min</span>
+                              <span class="status-badge badge status-badge--rag--purple">
+                                <img class="img-rating mr-1 " src="./asset/shrimpstirfrybrownrice/chef-hat.png" alt="">
+                                <img class="mr-2 img-rating " src="./asset/shrimpstirfrybrownrice/chef-hat.png"
+                                  alt="">Medium</span>
+                            </div>
+                            <div class="profile anim-data">
+                              <img src="./asset/pic.jpg" alt="" class="anim-data">
+                              <span class="text-sm ">@alicewood</span>
+                              <button id="followBtn" class="follow-btn  "><i
+                                  class="fa-solid fa-user-plus mr-1"></i>Follow</button>
+                            </div>
+                          </div>
+
+                          <div class="block-item-text mb-2">
+                            <input type="checkbox" hidden class="read-more-state" id="read-more">
+                            <ul class="recipe__ingredients d-flex">
+                              <li class="anim-data ">
+                                <span class="read-more-wrap">
+                                  <span class="text-sm my-2 ">
+                                   Generally, fresh catches of the day are best in terms quality. But often times, they can
+                                    be expensive and not everyone lives close to a coastline...
+                                    <span class="read-more-target  text-sm my-2">
+                                      That’s why I’m all for grabbing a bag of wild frozen shrimp for this recipe. Either
+                                      way, look for medium-sized shrimp that are peeled, deveined, and with tails removed.
+                                      The more they are pre-prepped, the easier (and faster) it will be to make this shrimp
+                                      fried rice!
+                                    </span>
+                                  </span>
+                                </span>
+                                <label for="read-more" class="text-black-sm read-more-trigger_closed">Read More</label>
+                                <label for="read-more" class="text-black-sm  read-more-trigger_opened">Read Less</label>
+                              </li>
+                            </ul>
+                            
+                          </div>
+                          <div class="hashtag mb-2 ">
+                            <ul class="recipe__ingredients d-flex">
+                              <li class="anim-data ">
+                              <span class="hashtag-color ">#ComfortFood</span>
+                              <span class="hashtag-color ">HealthyEats</span>
+                              <span class="hashtag-color ">#QuickRecipes</span>
+                              <span class="hashtag-color ">#ShrimpLover</span>
+                               <span class="hashtag-color ">#WholeGrainDelights</span>
+                           </li>                          
+                          </div>
+
+                          <div class="ingredients ">
+                            <h3 class="heading-md mb-2 anim-data">Ingredients</h3>
+                            <div class="scrollbar-sm">
+                              <ul class="recipe__ingredients anim-data">
+                                <li>
+                                  <label><input type="checkbox"><span class="text-sm">1 pound large shrimp, peeled and
+                                      deveined</span>
+                                </li>
+                                   <li>
+                                  <label><input type="checkbox"><span class="text-sm">1 teaspoon kosher salt</span>
+                                </li>
+                                   <li>
+                                  <label><input type="checkbox"><span class="text-sm">½ teaspoon ground white
+                                      pepper</span>
+                                </li>
+                                   <li>
+                                  <label><input type="checkbox"><span class="text-sm">3 tablespoons avocado oil</span>
+                                </li>
+                                   <li>
+                                  <label><input type="checkbox"><span class="text-sm">½ small onion, diced</span>
+                                </li>
+                                   <li>
+                                  <label><input type="checkbox"><span class="text-sm">2 green scallions, thinly sliced
+                                      (white and green parts
+                                      separated)</span>
+                                </li>
+                                   <li>
+                                  <label><input type="checkbox"><span class="text-sm">2 garlic cloves, minced</span>
+                                </li>
+                                   <li>
+                                  <label><input type="checkbox"><span class="text-sm">½ teaspoon minced ginger</span>
+                                </li>
+                                   <li>
+                                  <label><input type="checkbox"><span class="text-sm">1 ½ cup frozen peas and
+                                      carrots</span>
+                                </li>
+                                   <li>
+                                  <label><input type="checkbox"><span class="text-sm">3 large eggs, beaten</span>
+                                </li>
+
+                                   <li>
+                                  <label><input type="checkbox"><span class="text-sm">4 cups cooked white rice</span>
+                                </li>
+                                   <li>
+                                  <label><input type="checkbox"><span class="text-sm">3 tablespoons tamari soy sauce or
+                                      coconut aminos</span>
+                                </li>
+                                   <li>
+                                  <label><input type="checkbox"><span class="text-sm">2 teaspoons toasted sesame
+                                      oil</span>
+                                </li>
+                              </ul>
+                            </div>
+                          </div>
+
+                        </div>
+                      </div>
+                      <div class="row">
+                        <div class="col-12">
+                          <div class="heading-div anim-data">
+                            <div class="d-flex justify-content-between align-items-center">
+                              <div class="my-2 d-flex align-items-center">
+                                <img src="./asset/shrimpstirfrybrownrice/pot.png" alt="" class=" mr-2"
+                                  style="width: 3.5%;">
+                                <h3 class="heading-md">Step by Step Preparation Instruction:</h3>
+                              </div>
+                              <div class="text-right">
+                                <a class="button-arrow mr-1" href="#carouselExampleIndicators2" role="button"
+                                  data-slide="prev">
+                                  <i class="fa-solid fa-chevron-left"></i>
+                                </a>
+                                <a class="button-arrow mb-3 " href="#carouselExampleIndicators2" role="button"
+                                  data-slide="next">
+                                  <i class="fa-solid fa-chevron-right"></i>
+                                </a>
+                              </div>
+                            </div>
+                          </div>
+                          <div id="carouselExampleIndicators2" class="carousel slide" data-ride="carousel"
+                            data-interval="false">
+
+                            <div class="carousel-inner">
+
+                              <!-- First carousel item with 3 cards -->
+                              <div class="carousel-item  active">
+                                <div class="row">
+                                  <div class="col-md-4">
+                                    <div class="card anim-data-x" style="border:none">
+                                      <img class="img-fluid"
+                                        src="./asset/shrimpstirfrybrownrice/How-to-Make-Shrimp-Fried-Rice-1-1.webp"
+                                        style="width:100%;border-radius: 15px;">
+                                      <div class="card-body">
+                                        <p class="text-black-sm">Step 1 of 7</p>
+                                        <h4 class="heading-sm">Season the shrimp</h4>
+                                        <p class="text text-sm my-2">In a medium bowl, season the shrimp with the salt
+                                          and pepper. Set aside.</p>
+                                      </div>
+                                    </div>
+                                  </div>
+
+                                  <div class="col-md-4">
+                                    <div class="card anim-data-x" style="border:none">
+                                      <img class="img-fluid"
+                                        src="./asset/shrimpstirfrybrownrice/How-to-Make-Shrimp-Fried-Rice-2-1.webp"
+                                        style="width:100%;border-radius: 15px;">
+                                      <div class="card-body">
+                                        <p class="text-black-sm">Step 2 of 7</p>
+                                        <h4 class="heading-sm">Sear the shrimp</h4>
+                                        <p class="text text-sm my-2">Heat 2 tablespoon of avocado oil in a large wok or
+                                          skillet over medium-high heat until shimmering...</p>
+                                      </div>
+                                    </div>
+                                  </div>
+
+                                  <div class="col-md-4">
+                                    <div class="card anim-data-x" style="border:none">
+                                      <img class="img-fluid"
+                                        src="./asset/shrimpstirfrybrownrice/How-to-Make-Shrimp-Fried-Rice-30.webp"
+                                        style="width:100%;border-radius: 15px;">
+                                      <div class="card-body">
+                                        <p class="text-black-sm">Step 3 of 7</p>
+                                        <h4 class="heading-sm">Add the aromatics</h4>
+                                        <p class="text text-sm my-2">Add the onion, white parts of the green onion,
+                                          garlic, and ginger, and stir-fry for a minute, until fragrant.</p>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <!-- Second carousel item with 3 cards -->
+                              <div class="carousel-item">
+                                <div class="row">
+                                  <div class="col-md-4">
+                                    <div class="card anim-data-x" style="border:none">
+                                      <img class="img-fluid"
+                                        src="./asset/shrimpstirfrybrownrice/How-to-Make-Shrimp-Fried-Rice-1.webp"
+                                        style="width:100%;border-radius: 15px;">
+                                      <div class="card-body">
+                                        <p class="text-black-sm">Step 4 of 7</p>
+                                        <h4 class="heading-sm">Cook the veggies</h4>
+                                        <p class="text text-sm my-2">Add the frozen carrots and peas (no need to thaw),
+                                          and stir-fry for 1 to 2 minutes until warmed through.</p>
+                                      </div>
+                                    </div>
+                                  </div>
+
+                                  <div class="col-md-4">
+                                    <div class="card anim-data-x" style="border:none">
+                                      <img class="img-fluid"
+                                        src="./asset/shrimpstirfrybrownrice/How-to-Make-Shrimp-Fried-Rice-2.webp"
+                                        style="width:100%;border-radius: 15px;">
+                                      <div class="card-body">
+                                        <p class="text-black-sm">Step 5 of 7</p>
+                                        <h4 class="heading-sm">Cook the eggs</h4>
+                                        <p class="text text-sm my-2">Move the veggies to the side, then add the beaten
+                                          eggs and quickly scramble them until they're pillowy soft.</p>
+                                      </div>
+                                    </div>
+                                  </div>
+
+                                  <div class="col-md-4">
+                                    <div class="card anim-data-x" style="border:none">
+                                      <img class="img-fluid"
+                                        src="./asset/shrimpstirfrybrownrice/How-to-Make-Shrimp-Fried-Rice-4.webp"
+                                        style="width:100%;border-radius: 15px;">
+                                      <div class="card-body">
+                                        <p class="text-black-sm">Step 6 of 7</p>
+                                        <h4 class="heading-sm">Stir-fry the rice, seasoning, and shrimp</h4>
+                                        <p class="text text-sm my-2">Add the rice, shrimp, soy sauce, and sesame oil,
+                                          and stir-fry until the rice and shrimp are warmed through, about 2 minutes.
+                                        </p>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+
+                              <!-- Third carousel item with 3 cards -->
+                              <div class="carousel-item">
+                                <div class="row">
+                                  <div class="col-md-4">
+                                    <div class="card anim-data-x" style="border:none">
+                                      <img class="img-fluid" src="./asset/shrimpstirfrybrownrice/maxresdefault.jpg"
+                                        style="width:100%;border-radius: 15px;">
+                                      <div class="card-body">
+                                        <p class="text-black-sm">Step 7 of 7</p>
+                                        <h4 class="heading-sm">Garnish with green onions</h4>
+                                        <p class="text text-sm my-2">Stir in the green parts of the green onions before
+                                          serving.</p>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+
+                            </div>
+                          </div>
+
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-3 col-sm-12">
+            <div class="anim-data-x">
+              <div class="card main-white-card data-card-1 ">
+                <div class="card-body">
+                  <div class="heading-div mb-3">
+                    <div class="d-flex justify-content-between align-items-center">
+                      <div class="d-flex align-items-center">
+                        <img src="./asset/shrimpstirfrybrownrice/chat.png" alt="" class="img-sm mr-2">
+                        <h3 class="heading-md mr-2">Comments</h3>
+                        <span class="tag badge gray-tag">357</span>
+                      </div>
+                      <div class="d-flex">
+                        <div class="d-flex justify-content-between">
+                          <span class=" badge no-border status-badge--rag--white"><i
+                              class="fa-solid fa-heart mr-2 mr-2"></i>22.1k</span>
+                          <span class=" badge no-border status-badge--rag--white "><i
+                              class="fa-solid fa-eye mr-2 mr-2"></i>156.3k</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div  class="commentsec mb-3">
+                    <div class="scrollbarlgdiv" id="commentSection" >
+                      <div class="card mb-2 new-comment" style="border-radius: 15px;">
+                        <div class="card-body">
+                            <div class="comment-box">
+                                <div class="profile mb-2">
+                                  <img src="./asset/pic.jpg" alt="">
+                                    <span class="heading-md mb-1">@alicewood</span>
+                                </div>
+                                <p class="text-sm">Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium
+                                    eligendi
+                                    quam dicta, ea fugit alias.</p>
+    
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="text-black-sm">2/3/25</span>
+                                    <button class="tansparent-btn btn-sm">
+                                        <i class="fa fa-thumbs-up mr-2"></i>
+                                        <i class="fa-solid fa-heart"></i>
+                                    </button>
+    
+                                </div>
+                            </div>
+                        </div>
+                       </div>
+                     
+                    </div>
+                </div>
+                  <div class="comment-input-container">
+                    <input type="text" id="commentInput" class="comment-input " placeholder="Add new comment">
+                    <button class="data-btn" id="addComment"><i class="fas fa-paper-plane"></i></button>
+                    <span class="focus-border">
+                      <i></i>
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          
+        </div>
+        
+        </div>
+    </section>
+  </div>
+  </div>
+  <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lettering.js/0.7.0/jquery.lettering.min.js"></script>
+  <script src="./animation.js"></script>
+  <script>
+    $(document).ready(function () {
+        $('#addComment').click(function () {
+            let commentText = $('#commentInput').val().trim();
+            if (commentText !== '') {
+                let commentHtml = `
+                    <div class="card mb-2 new-comment" style="border-radius: 15px;">
+                        <div class="card-body">
+                            <div class="comment-box">
+                                <div class="profile mb-2">
+                                   <img src="./asset/pic.jpg" alt="">
+                                    <span class="heading-md mb-1">@alicewood</span>
+                                </div>
+                                <p class="text-sm">${commentText}</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="text-black-sm">${new Date().toLocaleDateString()}</span>
+                                    <button class="tansparent-btn btn-sm">
+                                        <i class="fa fa-thumbs-up mr-2"></i>
+                                        <i class="fa-solid fa-heart"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+    
+                // Temporarily add the new comment above the input field
+                let tempComment = $(commentHtml).appendTo('#commentSection').css({
+                    'position': 'absolute',
+                    'bottom': $('#commentInput').offset().bottom + 'px', // Position above the input field
+                    'right': $('#commentInput').offset().right + 'px',
+                    'opacity': '1', // Ensure opacity is kept
+                    'transform': 'translateY(0px)', // Start slightly above
+                    'width':90+'%',
+                    'transition': 'transform 0.5s ease, opacity 0.5s ease', // Smooth transition for position and opacity
+                });
+    
+                //Add an upward bounce effect by moving it up, then settle into place
+                setTimeout(() => {
+                    tempComment.css({
+                        'transform': 'translateY(-40px)', 
+                    });
+                }, 600); 
+    
+                // After the bounce, move the card into its final position
+                setTimeout(() => {
+                    tempComment.css({
+                        'width': 100+'%',
+                        'position': 'relative', // Move it within the comment section
+                        'bottom': '0',
+                        'left': '0',
+                        'transform': 'translateY(0)', // Reset to final position
+                    });
+    
+                    $('#commentInput').val(''); // Clear the input field
+                }, 800); // After 0.8 seconds, reset position to the final one
+            }
+        });
+    });
+</script>
+
+</body>
+
+</html>
